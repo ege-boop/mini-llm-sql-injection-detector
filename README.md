@@ -1,7 +1,5 @@
 # Mini-LLM SQL Injection Detector
 
-[![tests](https://github.com/ege-boop/mini-llm-sql-injection-detector/actions/workflows/tests.yml/badge.svg)](https://github.com/ege-boop/mini-llm-sql-injection-detector/actions)
-
 A small GPT **written from scratch in PyTorch** (attention head, transformer block, training loop, sampling) and trained character by character on SQL injection payloads. Its next-character predictions are then reused as an **anomaly detector**: a model that only ever saw attacks finds attacks unsurprising and ordinary input surprising.
 
 **Stack:** Python, PyTorch, pandas, matplotlib, pytest
